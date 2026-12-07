@@ -4,7 +4,7 @@
     <!-- The approximate position is enough to find the diocese -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <application
-        android:label="aelf_flutter"
+        android:label="AELF"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
